@@ -1,8 +1,8 @@
 {
   "versionName": "1.14.0",
-  "versionCode": 1167,
-  "releasedAt": "2026-12-12T17:56:26Z",
-  "releaseUrl": "https://github.com/team-gruchat/gruchat-app-desktop-dev-release/releases/tag/v1.14.0-dev.1167",
-  "mac": {"url":"https://github.com/team-gruchat/gruchat-app-desktop-dev-release/releases/download/v1.14.0-dev.1167/Dev.GruChat-1.14.0.dmg","size":277362565},
-  "windows": null
+  "versionCode": 1168,
+  "releasedAt": "2026-12-12T20:02:41Z",
+  "releaseUrl": "https://github.com/team-gruchat/gruchat-app-desktop-dev-release/releases/tag/v1.14.0-dev.1168",
+  "mac": {"url":"https://github.com/team-gruchat/gruchat-app-desktop-dev-release/releases/download/v1.14.0-dev.1168/Dev.GruChat-1.14.0.dmg","size":277399811},
+  "windows": {"url":"https://github.com/team-gruchat/gruchat-app-desktop-dev-release/releases/download/v1.14.0-dev.1168/Dev.GruChat-1.14.1168.msi","size":282849280}
 }
